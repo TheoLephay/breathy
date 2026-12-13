@@ -1,0 +1,6 @@
+[submodule "bme690_api"]
+	path = firmware/components/BME690_SensorAPI
+	url = https://github.com/boschsensortec/BME690_SensorAPI.git
+[submodule "firmware/components/epd_driver"]
+	path = firmware/components/epd_driver
+	url = https://github.com/TheoLephay/esp-idf-ssd1683-epaper-bwr.git

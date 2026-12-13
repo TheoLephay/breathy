@@ -1,0 +1,13 @@
+idf_component_register(SRCS "firmware.c"
+                            "power.c"
+                            "i2c_bus.c"
+                            "max17048.c"
+                            "Battery_Task.c"
+                            "Sensor_Task.c"
+                            "Display_Task.c"
+                            "ui_model.c"
+                            "ui_layout.c"
+                            "gfx.c"
+                            "font_nunito.c"
+                    INCLUDE_DIRS "."
+                    )
